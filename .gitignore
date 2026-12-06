@@ -1,5 +1,6 @@
 node_modules/
 dist/
 screenshots/
+deploy/
 *.log
 .DS_Store
